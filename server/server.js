@@ -15,8 +15,7 @@ app.use(express.urlencoded({extended: true}));
 app.use('/auth', authRoute); 
 app.use('/items', itemRoute);
 app.use('/posts', postRoute);
-
-const PORT = 3001;
+const PORT = 3000;
 
 sequelize.authenticate()
 .then(() =>{

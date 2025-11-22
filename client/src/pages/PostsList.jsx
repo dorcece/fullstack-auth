@@ -18,7 +18,7 @@ const PostsList = () => {
         if (!window.confirm("Yakin hapus post ini?")) return;
 
         try {
-            await postsService.delete(id);
+            await postsService.remove(id);
             fetchPosts(); // refresh list
         } catch (error) {
             alert("Gagal menghapus post");

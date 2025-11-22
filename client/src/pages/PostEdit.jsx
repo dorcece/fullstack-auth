@@ -11,7 +11,7 @@ const PostsEdit = () => {
 
     useEffect(() => {
         const fetchData = async () => {
-            const res = await postsService.getById(id);
+            const res = await postService.getById(id);
             setTitle(res.data.title);
             setContent(res.data.content);
         };
@@ -21,7 +21,7 @@ const PostsEdit = () => {
     const handleSubmit = async (e) => {
         e.preventDefault();
         try {
-            await postsService.update(id, { title, content });
+            await postService.update(id, { title, content });
             navigate("/posts");
         } catch (error) {
             alert("Gagal update post");
