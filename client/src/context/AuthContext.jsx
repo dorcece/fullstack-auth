@@ -15,17 +15,20 @@ export const AuthProvider = ({children}) => {
 
     const login = async (credentials) => {
         const userData = await authService.login(credentials);
+        localStorage.setItem("user", JSON.stringify(userData)); // FIX
         setUser(userData);
         return userData;
     };
 
     const register = async (userData) => {
         const newUser = await authService.register(userData);
+        localStorage.setItem("user", JSON.stringify(newUser)); // FIX
         setUser(newUser);
         return newUser;
     };
 
     const logout = () => {
+        localStorage.removeItem("user"); // FIX
         authService.logout();
         setUser(null)
     };

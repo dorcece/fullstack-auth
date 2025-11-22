@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
-import postService from "../services/postService";
+import postService from "../services/postsService";
 
 const PostsEdit = () => {
     const { id } = useParams();

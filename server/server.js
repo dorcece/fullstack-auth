@@ -16,7 +16,7 @@ app.use('/auth', authRoute);
 app.use('/items', itemRoute);
 app.use('/posts', postRoute);
 
-const PORT = 3000;
+const PORT = 3001;
 
 sequelize.authenticate()
 .then(() =>{

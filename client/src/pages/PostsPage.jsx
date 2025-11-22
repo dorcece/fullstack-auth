@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import postService from "../services/postService";
+import postService from "../services/postsService";
 
 export default function PostsPage() {
   const [posts, setPosts] = useState([]);

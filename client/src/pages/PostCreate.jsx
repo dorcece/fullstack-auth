@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import postService from "../services/postService";
+import postService from "../services/postsService";
 
 export default function PostCreate() {
   const [title, setTitle] = useState("");
